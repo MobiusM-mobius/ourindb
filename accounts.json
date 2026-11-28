@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-11-28T11:43:42.765Z",
+  "updatedAt": "2026-11-28T11:43:48.188Z",
   "root": {
     "avatarUrl": "",
     "bannerUrl": "",
@@ -1202,7 +1202,7 @@
       "bannerUrl": "/uploads/banners/KJPU2VEZUKHBD2U791NN-gny6rh.webp",
       "bannerType": "image",
       "createdAt": "2026-11-02T10:22:57.597Z",
-      "updatedAt": "2026-11-28T11:43:42.765Z",
+      "updatedAt": "2026-11-28T11:43:48.188Z",
       "createdById": "ROOTDEVELOPER000001",
       "createdBy": {
         "id": "ROOTDEVELOPER000001",
@@ -1212,25 +1212,6 @@
       },
       "children": [],
       "slots": [
-        {
-          "id": "SQYESRNGBZNX1QN2RDDHS",
-          "number": "6283849480270",
-          "label": "73",
-          "ownerId": "KJPU2VEZUKHBD2U791NN",
-          "owner": {
-            "id": "KJPU2VEZUKHBD2U791NN",
-            "username": "andri",
-            "displayName": "andri",
-            "role": "partner"
-          },
-          "addedById": "KJPU2VEZUKHBD2U791NN",
-          "addedBy": {
-            "id": "KJPU2VEZUKHBD2U791NN",
-            "username": "andri",
-            "role": "partner"
-          },
-          "createdAt": "2026-11-12T11:19:10.833Z"
-        },
         {
           "id": "S4WJZ8Q653UQYM80EDMX1",
           "number": "6285692378885",
