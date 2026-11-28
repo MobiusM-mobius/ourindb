@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-11-28T17:01:54.084Z",
+  "updatedAt": "2026-11-28T18:13:01.163Z",
   "root": {
     "avatarUrl": "",
     "bannerUrl": "",
@@ -2368,7 +2368,7 @@
       "bannerUrl": "",
       "bannerType": "",
       "createdAt": "2026-11-06T06:29:59.679Z",
-      "updatedAt": "2026-11-27T23:02:54.905Z",
+      "updatedAt": "2026-11-28T18:13:01.163Z",
       "createdById": "ROOTDEVELOPER000001",
       "createdBy": {
         "id": "ROOTDEVELOPER000001",
@@ -2396,6 +2396,25 @@
             "role": "partner"
           },
           "createdAt": "2026-11-09T06:51:19.774Z"
+        },
+        {
+          "id": "S5LL5LP2E0MXW5PPHLVYX",
+          "number": "573177874816",
+          "label": "iPhone 11 Pro ⚠️",
+          "ownerId": "PC9048S2R1T74UWENW7X",
+          "owner": {
+            "id": "PC9048S2R1T74UWENW7X",
+            "username": "Rapxourin",
+            "displayName": "Rapxourin",
+            "role": "partner"
+          },
+          "addedById": "PC9048S2R1T74UWENW7X",
+          "addedBy": {
+            "id": "PC9048S2R1T74UWENW7X",
+            "username": "Rapxourin",
+            "role": "partner"
+          },
+          "createdAt": "2026-11-28T18:13:01.163Z"
         }
       ]
     },
