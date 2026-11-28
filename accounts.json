@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-11-28T12:17:49.155Z",
+  "updatedAt": "2026-11-28T13:53:20.230Z",
   "root": {
     "avatarUrl": "",
     "bannerUrl": "",
@@ -1801,7 +1801,7 @@
       "bannerUrl": "",
       "bannerType": "",
       "createdAt": "2026-11-04T09:51:39.823Z",
-      "updatedAt": "2026-11-04T09:55:29.329Z",
+      "updatedAt": "2026-11-28T13:53:20.230Z",
       "createdById": "ROOTDEVELOPER000001",
       "createdBy": {
         "id": "ROOTDEVELOPER000001",
@@ -1829,6 +1829,25 @@
             "role": "reseller"
           },
           "createdAt": "2026-11-04T09:55:29.329Z"
+        },
+        {
+          "id": "SM1USAAJZXZT2JPHX46H5",
+          "number": "085336120829",
+          "label": "Bantu member",
+          "ownerId": "LC4AP3VNHEDK8H61NVJ7",
+          "owner": {
+            "id": "LC4AP3VNHEDK8H61NVJ7",
+            "username": "Luisfigo",
+            "displayName": "Luisfigo",
+            "role": "reseller"
+          },
+          "addedById": "LC4AP3VNHEDK8H61NVJ7",
+          "addedBy": {
+            "id": "LC4AP3VNHEDK8H61NVJ7",
+            "username": "Luisfigo",
+            "role": "reseller"
+          },
+          "createdAt": "2026-11-28T13:53:20.230Z"
         }
       ]
     },
