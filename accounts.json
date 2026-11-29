@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-11-29T15:21:41.910Z",
+  "updatedAt": "2026-11-29T15:23:46.279Z",
   "root": {
     "avatarUrl": "",
     "bannerUrl": "",
@@ -2236,7 +2236,7 @@
       "bannerUrl": "",
       "bannerType": "",
       "createdAt": "2026-11-05T11:57:43.409Z",
-      "updatedAt": "2026-11-29T15:21:41.910Z",
+      "updatedAt": "2026-11-29T15:23:46.279Z",
       "createdById": "ROOTDEVELOPER000001",
       "createdBy": {
         "id": "ROOTDEVELOPER000001",
@@ -2253,7 +2253,27 @@
           "createdAt": "2026-11-05T12:39:34.427Z"
         }
       ],
-      "slots": []
+      "slots": [
+        {
+          "id": "SFUM3F0KSCAG3S0D3UE3Z",
+          "number": "6283133535462",
+          "label": "FULLUP OURIN",
+          "ownerId": "11LTUGDV09RJEYEKHD7F",
+          "owner": {
+            "id": "11LTUGDV09RJEYEKHD7F",
+            "username": "kenzyryu",
+            "displayName": "kenzyryu",
+            "role": "partner"
+          },
+          "addedById": "11LTUGDV09RJEYEKHD7F",
+          "addedBy": {
+            "id": "11LTUGDV09RJEYEKHD7F",
+            "username": "kenzyryu",
+            "role": "partner"
+          },
+          "createdAt": "2026-11-29T15:23:46.279Z"
+        }
+      ]
     },
     {
       "id": "ENJHXPDFRB9Y8BF0SSFP",
