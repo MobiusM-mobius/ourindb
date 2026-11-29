@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-11-29T09:00:57.576Z",
+  "updatedAt": "2026-11-29T15:21:41.910Z",
   "root": {
     "avatarUrl": "",
     "bannerUrl": "",
@@ -2236,7 +2236,7 @@
       "bannerUrl": "",
       "bannerType": "",
       "createdAt": "2026-11-05T11:57:43.409Z",
-      "updatedAt": "2026-11-18T05:18:53.583Z",
+      "updatedAt": "2026-11-29T15:21:41.910Z",
       "createdById": "ROOTDEVELOPER000001",
       "createdBy": {
         "id": "ROOTDEVELOPER000001",
@@ -2253,27 +2253,7 @@
           "createdAt": "2026-11-05T12:39:34.427Z"
         }
       ],
-      "slots": [
-        {
-          "id": "SVF9438ZCPYJURYK1C2SF",
-          "number": "6283133535462",
-          "label": "FULUP OURIN",
-          "ownerId": "11LTUGDV09RJEYEKHD7F",
-          "owner": {
-            "id": "11LTUGDV09RJEYEKHD7F",
-            "username": "kenzyryu",
-            "displayName": "kenzyryu",
-            "role": "partner"
-          },
-          "addedById": "11LTUGDV09RJEYEKHD7F",
-          "addedBy": {
-            "id": "11LTUGDV09RJEYEKHD7F",
-            "username": "kenzyryu",
-            "role": "partner"
-          },
-          "createdAt": "2026-11-18T05:16:51.307Z"
-        }
-      ]
+      "slots": []
     },
     {
       "id": "ENJHXPDFRB9Y8BF0SSFP",
