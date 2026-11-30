@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-11-29T15:23:46.279Z",
+  "updatedAt": "2026-11-30T02:45:48.039Z",
   "root": {
     "avatarUrl": "",
     "bannerUrl": "",
@@ -2883,7 +2883,7 @@
       "bannerUrl": "",
       "bannerType": "",
       "createdAt": "2026-11-20T14:06:29.585Z",
-      "updatedAt": "2026-11-20T17:42:27.823Z",
+      "updatedAt": "2026-11-30T02:45:48.039Z",
       "createdById": "ROOTDEVELOPER000001",
       "createdBy": {
         "id": "ROOTDEVELOPER000001",
@@ -2892,27 +2892,7 @@
         "role": "developer"
       },
       "children": [],
-      "slots": [
-        {
-          "id": "SNYL3RKPDMVD516Q7LZJ9",
-          "number": "085713598265",
-          "label": "Wa 1",
-          "ownerId": "MPYMFAB7UJJ87HE459SB",
-          "owner": {
-            "id": "MPYMFAB7UJJ87HE459SB",
-            "username": "yogijb",
-            "displayName": "yogijb",
-            "role": "reseller"
-          },
-          "addedById": "MPYMFAB7UJJ87HE459SB",
-          "addedBy": {
-            "id": "MPYMFAB7UJJ87HE459SB",
-            "username": "yogijb",
-            "role": "reseller"
-          },
-          "createdAt": "2026-11-20T17:42:27.823Z"
-        }
-      ]
+      "slots": []
     },
     {
       "id": "DJ023HNZATY4Z19GLKYU",
