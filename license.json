@@ -707,13 +707,6 @@
       "note": "",
       "since": 1795860855,
       "lastSeen": 1795942225
-    },
-    "085180978366": {
-      "active": true,
-      "revoked": false,
-      "note": "",
-      "since": 1796006792,
-      "lastSeen": null
     }
   },
   "challenges": {}
