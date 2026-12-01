@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-01T12:08:11.532Z",
+  "updatedAt": "2026-12-01T16:31:50.214Z",
   "root": {
     "avatarUrl": "",
     "bannerUrl": "",
@@ -1392,7 +1392,7 @@
       "bannerUrl": "/uploads/banners/KJPU2VEZUKHBD2U791NN-gny6rh.webp",
       "bannerType": "image",
       "createdAt": "2026-11-02T10:22:57.597Z",
-      "updatedAt": "2026-12-01T10:21:26.068Z",
+      "updatedAt": "2026-12-01T16:31:50.214Z",
       "createdById": "ROOTDEVELOPER000001",
       "createdBy": {
         "id": "ROOTDEVELOPER000001",
@@ -1420,6 +1420,25 @@
             "role": "partner"
           },
           "createdAt": "2026-12-01T10:21:26.068Z"
+        },
+        {
+          "id": "SSKVGCS9541BX1KECH9UF",
+          "number": "62883047913384",
+          "label": "ya",
+          "ownerId": "KJPU2VEZUKHBD2U791NN",
+          "owner": {
+            "id": "KJPU2VEZUKHBD2U791NN",
+            "username": "andri",
+            "displayName": "andri",
+            "role": "partner"
+          },
+          "addedById": "KJPU2VEZUKHBD2U791NN",
+          "addedBy": {
+            "id": "KJPU2VEZUKHBD2U791NN",
+            "username": "andri",
+            "role": "partner"
+          },
+          "createdAt": "2026-12-01T16:31:50.214Z"
         }
       ]
     },
