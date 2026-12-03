@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-03T05:18:17.067Z",
+  "updatedAt": "2026-12-03T05:34:39.216Z",
   "root": {
     "avatarUrl": "",
     "bannerUrl": "",
@@ -3263,7 +3263,7 @@
       "bannerUrl": "",
       "bannerType": "",
       "createdAt": "2026-11-20T14:06:29.585Z",
-      "updatedAt": "2026-12-03T05:18:17.067Z",
+      "updatedAt": "2026-12-03T05:34:39.216Z",
       "createdById": "ROOTDEVELOPER000001",
       "createdBy": {
         "id": "ROOTDEVELOPER000001",
@@ -3272,27 +3272,7 @@
         "role": "developer"
       },
       "children": [],
-      "slots": [
-        {
-          "id": "SP9H0JHBFQP2REB8A9SWQ",
-          "number": "6283841634385",
-          "label": "BOT YOGI",
-          "ownerId": "MPYMFAB7UJJ87HE459SB",
-          "owner": {
-            "id": "MPYMFAB7UJJ87HE459SB",
-            "username": "yogijb",
-            "displayName": "yogijb",
-            "role": "reseller"
-          },
-          "addedById": "MPYMFAB7UJJ87HE459SB",
-          "addedBy": {
-            "id": "MPYMFAB7UJJ87HE459SB",
-            "username": "yogijb",
-            "role": "reseller"
-          },
-          "createdAt": "2026-12-03T05:18:17.067Z"
-        }
-      ]
+      "slots": []
     },
     {
       "id": "DJ023HNZATY4Z19GLKYU",
