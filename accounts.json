@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-03T12:36:20.017Z",
+  "updatedAt": "2026-12-03T12:36:20.106Z",
   "root": {
     "avatarUrl": "",
     "bannerUrl": "",
@@ -3392,10 +3392,10 @@
       "passwordHash": "scrypt$16384$8$1$3c9c57f26aa3b3313aeca0914c828b6f$07846f5a8d8012b06d6f63bba3f8d999bd327cf11ed0d102af4332d5ec1c22d7049d48e673b941c43cc2b264017010d272ff17a87735aa221d0a4af25c63370e",
       "status": "active",
       "avatarUrl": "/uploads/avatars/BPHZTF3FDPWGRK1UNSUF-pzrhef.webp",
-      "bannerUrl": "",
-      "bannerType": "",
+      "bannerUrl": "/uploads/banners/BPHZTF3FDPWGRK1UNSUF-km9cbn.webp",
+      "bannerType": "image",
       "createdAt": "2026-12-03T12:27:37.701Z",
-      "updatedAt": "2026-12-03T12:36:20.017Z",
+      "updatedAt": "2026-12-03T12:36:20.106Z",
       "createdById": "ROOTDEVELOPER000001",
       "createdBy": {
         "id": "ROOTDEVELOPER000001",
