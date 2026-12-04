@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-04T12:52:33.936Z",
+  "updatedAt": "2026-12-04T13:21:06.862Z",
   "root": {
     "avatarUrl": "",
     "bannerUrl": "",
@@ -1027,7 +1027,7 @@
       "bannerUrl": "",
       "bannerType": "",
       "createdAt": "2026-11-01T11:41:03.785Z",
-      "updatedAt": "2026-11-27T08:41:21.121Z",
+      "updatedAt": "2026-12-04T13:21:06.862Z",
       "createdById": "ROOTDEVELOPER000001",
       "createdBy": {
         "id": "ROOTDEVELOPER000001",
@@ -1055,6 +1055,25 @@
             "role": "partner"
           },
           "createdAt": "2026-11-27T08:41:21.121Z"
+        },
+        {
+          "id": "S4N1453DM5CLWGJ8DBBP3",
+          "number": "6281511356773",
+          "label": "buyer",
+          "ownerId": "1Q56X3W7VT1RK6DKZQJ6",
+          "owner": {
+            "id": "1Q56X3W7VT1RK6DKZQJ6",
+            "username": "nopal",
+            "displayName": "Nopal partner",
+            "role": "partner"
+          },
+          "addedById": "1Q56X3W7VT1RK6DKZQJ6",
+          "addedBy": {
+            "id": "1Q56X3W7VT1RK6DKZQJ6",
+            "username": "nopal",
+            "role": "partner"
+          },
+          "createdAt": "2026-12-04T13:21:06.862Z"
         }
       ]
     },
