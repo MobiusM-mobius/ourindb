@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-04T07:53:12.342Z",
+  "updatedAt": "2026-12-04T08:36:46.311Z",
   "root": {
     "avatarUrl": "",
     "bannerUrl": "",
@@ -1643,7 +1643,7 @@
       "bannerUrl": "",
       "bannerType": "",
       "createdAt": "2026-11-02T12:36:08.716Z",
-      "updatedAt": "2026-12-04T07:53:12.342Z",
+      "updatedAt": "2026-12-04T08:36:46.311Z",
       "createdById": "ROOTDEVELOPER000001",
       "createdBy": {
         "id": "ROOTDEVELOPER000001",
@@ -1651,7 +1651,15 @@
         "displayName": "Developer",
         "role": "developer"
       },
-      "children": [],
+      "children": [
+        {
+          "id": "CW2FBRC78U52528CRSC7",
+          "username": "wenss",
+          "displayName": "wenss",
+          "role": "owner",
+          "createdAt": "2026-12-04T08:36:46.311Z"
+        }
+      ],
       "slots": [
         {
           "id": "SWBJ82GQ3L5UP3DK3A3RT",
@@ -3554,6 +3562,28 @@
         "username": "ajidev",
         "displayName": "Developer",
         "role": "developer"
+      },
+      "children": [],
+      "slots": []
+    },
+    {
+      "id": "CW2FBRC78U52528CRSC7",
+      "username": "wenss",
+      "displayName": "wenss",
+      "role": "owner",
+      "passwordHash": "scrypt$16384$8$1$d41eda7c0ffdb32dddecd8058b93f550$5b59df41ee282087183c67378d00b82f41fa6ddfe15a4bc64d49c36538bbc10d67bb6986bbe3f8ff5c1d614da580bc55c9e85283de1ed72c642ae4ebe7b4ef7a",
+      "status": "active",
+      "avatarUrl": "",
+      "bannerUrl": "",
+      "bannerType": "",
+      "createdAt": "2026-12-04T08:36:46.311Z",
+      "updatedAt": "2026-12-04T08:36:46.311Z",
+      "createdById": "SYJXWXEGVQJ8FFZ11PXC",
+      "createdBy": {
+        "id": "SYJXWXEGVQJ8FFZ11PXC",
+        "username": "Hyuu",
+        "displayName": "Developer",
+        "role": "staff"
       },
       "children": [],
       "slots": []
