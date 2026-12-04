@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-04T08:41:28.876Z",
+  "updatedAt": "2026-12-04T08:51:06.545Z",
   "root": {
     "avatarUrl": "",
     "bannerUrl": "",
@@ -2936,7 +2936,7 @@
       "bannerUrl": "",
       "bannerType": "",
       "createdAt": "2026-11-06T06:29:59.679Z",
-      "updatedAt": "2026-11-28T18:13:01.163Z",
+      "updatedAt": "2026-12-04T08:51:06.545Z",
       "createdById": "ROOTDEVELOPER000001",
       "createdBy": {
         "id": "ROOTDEVELOPER000001",
@@ -2983,6 +2983,25 @@
             "role": "partner"
           },
           "createdAt": "2026-11-28T18:13:01.163Z"
+        },
+        {
+          "id": "SWWM28MFKF1SU3CJHDUC7",
+          "number": "6283861570467",
+          "label": "MEMBER HYU",
+          "ownerId": "PC9048S2R1T74UWENW7X",
+          "owner": {
+            "id": "PC9048S2R1T74UWENW7X",
+            "username": "Rapxourin",
+            "displayName": "Rapxourin",
+            "role": "partner"
+          },
+          "addedById": "PC9048S2R1T74UWENW7X",
+          "addedBy": {
+            "id": "PC9048S2R1T74UWENW7X",
+            "username": "Rapxourin",
+            "role": "partner"
+          },
+          "createdAt": "2026-12-04T08:51:06.545Z"
         }
       ]
     },
