@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-04T08:40:01.794Z",
+  "updatedAt": "2026-12-04T08:41:28.876Z",
   "root": {
     "avatarUrl": "",
     "bannerUrl": "",
@@ -3577,7 +3577,7 @@
       "bannerUrl": "",
       "bannerType": "",
       "createdAt": "2026-12-04T08:36:46.311Z",
-      "updatedAt": "2026-12-04T08:40:01.794Z",
+      "updatedAt": "2026-12-04T08:41:28.876Z",
       "createdById": "SYJXWXEGVQJ8FFZ11PXC",
       "createdBy": {
         "id": "SYJXWXEGVQJ8FFZ11PXC",
@@ -3586,7 +3586,27 @@
         "role": "staff"
       },
       "children": [],
-      "slots": []
+      "slots": [
+        {
+          "id": "SARX43GXML8CD7CSK95LB",
+          "number": "083861570467",
+          "label": "WhatsApp bisnis",
+          "ownerId": "CW2FBRC78U52528CRSC7",
+          "owner": {
+            "id": "CW2FBRC78U52528CRSC7",
+            "username": "wenss",
+            "displayName": "wenss",
+            "role": "owner"
+          },
+          "addedById": "CW2FBRC78U52528CRSC7",
+          "addedBy": {
+            "id": "CW2FBRC78U52528CRSC7",
+            "username": "wenss",
+            "role": "owner"
+          },
+          "createdAt": "2026-12-04T08:41:28.876Z"
+        }
+      ]
     }
   ]
 }
