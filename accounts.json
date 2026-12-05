@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-05T10:24:50.252Z",
+  "updatedAt": "2026-12-05T10:27:54.906Z",
   "root": {
     "avatarUrl": "",
     "bannerUrl": "",
@@ -1662,7 +1662,7 @@
       "bannerUrl": "",
       "bannerType": "",
       "createdAt": "2026-11-02T12:36:08.716Z",
-      "updatedAt": "2026-12-04T08:36:46.311Z",
+      "updatedAt": "2026-12-05T10:27:54.906Z",
       "createdById": "ROOTDEVELOPER000001",
       "createdBy": {
         "id": "ROOTDEVELOPER000001",
@@ -1983,25 +1983,6 @@
             "role": "staff"
           },
           "createdAt": "2026-12-01T05:11:04.628Z"
-        },
-        {
-          "id": "SVFMR5W8RQ5H8Y5ELY69G",
-          "number": "6288388607770",
-          "label": "",
-          "ownerId": "SYJXWXEGVQJ8FFZ11PXC",
-          "owner": {
-            "id": "SYJXWXEGVQJ8FFZ11PXC",
-            "username": "Hyuu",
-            "displayName": "Developer",
-            "role": "staff"
-          },
-          "addedById": "SYJXWXEGVQJ8FFZ11PXC",
-          "addedBy": {
-            "id": "SYJXWXEGVQJ8FFZ11PXC",
-            "username": "Hyuu",
-            "role": "staff"
-          },
-          "createdAt": "2026-12-04T07:18:29.752Z"
         },
         {
           "id": "SDXR1GXXER8DG9EL3JJY3",
