@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-05T10:46:48.352Z",
+  "updatedAt": "2026-12-05T23:08:06.971Z",
   "root": {
     "avatarUrl": "",
     "bannerUrl": "",
@@ -3692,7 +3692,7 @@
       "bannerUrl": "/uploads/banners/ZMMFNY50PJF1R112N8JU-67gw5b.webp",
       "bannerType": "image",
       "createdAt": "2026-12-05T08:28:14.782Z",
-      "updatedAt": "2026-12-05T10:46:48.352Z",
+      "updatedAt": "2026-12-05T23:08:06.971Z",
       "createdById": "BPHZTF3FDPWGRK1UNSUF",
       "createdBy": {
         "id": "BPHZTF3FDPWGRK1UNSUF",
@@ -3701,7 +3701,27 @@
         "role": "staff"
       },
       "children": [],
-      "slots": []
+      "slots": [
+        {
+          "id": "SSSJP4TDXVAH38HEE4HSA",
+          "number": "0888388607770",
+          "label": "WhatsApp kedua",
+          "ownerId": "ZMMFNY50PJF1R112N8JU",
+          "owner": {
+            "id": "ZMMFNY50PJF1R112N8JU",
+            "username": "Keisya",
+            "displayName": "Keisya",
+            "role": "owner"
+          },
+          "addedById": "ZMMFNY50PJF1R112N8JU",
+          "addedBy": {
+            "id": "ZMMFNY50PJF1R112N8JU",
+            "username": "Keisya",
+            "role": "owner"
+          },
+          "createdAt": "2026-12-05T23:08:06.971Z"
+        }
+      ]
     }
   ]
 }
