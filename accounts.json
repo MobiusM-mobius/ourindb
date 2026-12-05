@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-05T08:28:14.782Z",
+  "updatedAt": "2026-12-05T08:33:00.876Z",
   "root": {
     "avatarUrl": "",
     "bannerUrl": "",
@@ -3601,7 +3601,7 @@
       "bannerUrl": "/uploads/banners/BPHZTF3FDPWGRK1UNSUF-km9cbn.webp",
       "bannerType": "image",
       "createdAt": "2026-12-03T12:27:37.701Z",
-      "updatedAt": "2026-12-05T08:28:14.782Z",
+      "updatedAt": "2026-12-05T08:33:00.876Z",
       "createdById": "ROOTDEVELOPER000001",
       "createdBy": {
         "id": "ROOTDEVELOPER000001",
@@ -3616,6 +3616,13 @@
           "displayName": "Keisya",
           "role": "owner",
           "createdAt": "2026-12-05T08:28:14.782Z"
+        },
+        {
+          "id": "5N61287LY361S5U41EJH",
+          "username": "Keisya01",
+          "displayName": "Keisya01",
+          "role": "owner",
+          "createdAt": "2026-12-05T08:33:00.876Z"
         }
       ],
       "slots": []
@@ -3674,6 +3681,28 @@
       "bannerType": "",
       "createdAt": "2026-12-05T08:28:14.782Z",
       "updatedAt": "2026-12-05T08:28:14.782Z",
+      "createdById": "BPHZTF3FDPWGRK1UNSUF",
+      "createdBy": {
+        "id": "BPHZTF3FDPWGRK1UNSUF",
+        "username": "leemanho",
+        "displayName": "leemanho",
+        "role": "staff"
+      },
+      "children": [],
+      "slots": []
+    },
+    {
+      "id": "5N61287LY361S5U41EJH",
+      "username": "Keisya01",
+      "displayName": "Keisya01",
+      "role": "owner",
+      "passwordHash": "scrypt$16384$8$1$b2370b28fa07d27c132078491e708431$a1fdcc9cf809d666609ed71580189a60083f59f48bc179770d50093550cc69d2998535e219dbef92b34853f38304737b0954d4907796661bfeada8aa23684476",
+      "status": "active",
+      "avatarUrl": "",
+      "bannerUrl": "",
+      "bannerType": "",
+      "createdAt": "2026-12-05T08:33:00.876Z",
+      "updatedAt": "2026-12-05T08:33:00.876Z",
       "createdById": "BPHZTF3FDPWGRK1UNSUF",
       "createdBy": {
         "id": "BPHZTF3FDPWGRK1UNSUF",
