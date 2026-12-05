@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-04T23:26:03.306Z",
+  "updatedAt": "2026-12-05T05:42:02.814Z",
   "root": {
     "avatarUrl": "",
     "bannerUrl": "",
@@ -2501,7 +2501,7 @@
       "bannerUrl": "",
       "bannerType": "",
       "createdAt": "2026-11-04T14:21:36.990Z",
-      "updatedAt": "2026-12-04T11:37:23.393Z",
+      "updatedAt": "2026-12-05T05:42:02.814Z",
       "createdById": "ROOTDEVELOPER000001",
       "createdBy": {
         "id": "ROOTDEVELOPER000001",
@@ -2556,25 +2556,6 @@
             "role": "reseller"
           },
           "createdAt": "2026-11-16T08:08:43.667Z"
-        },
-        {
-          "id": "SSDL3Q4CQ9RNF2YYUJJ3F",
-          "number": "6282256696490",
-          "label": "Bott",
-          "ownerId": "EEF6549K2PXNLAD36PCM",
-          "owner": {
-            "id": "EEF6549K2PXNLAD36PCM",
-            "username": "SayClooc",
-            "displayName": "SayClooc",
-            "role": "reseller"
-          },
-          "addedById": "EEF6549K2PXNLAD36PCM",
-          "addedBy": {
-            "id": "EEF6549K2PXNLAD36PCM",
-            "username": "SayClooc",
-            "role": "reseller"
-          },
-          "createdAt": "2026-12-04T11:37:23.393Z"
         }
       ]
     },
