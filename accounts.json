@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-05T10:29:59.933Z",
+  "updatedAt": "2026-12-05T10:46:10.763Z",
   "root": {
     "avatarUrl": "",
     "bannerUrl": "",
@@ -3689,10 +3689,10 @@
       "passwordHash": "scrypt$16384$8$1$088920173aa520996d23896d43446c73$e0d9296a0c5461556f27098574308cf51c21e3b3e6f00111e4b4bb7cb7d3004d6b799c68a014c98e505ae3fb505e46665621fbd1c5367360889424f682ba02a9",
       "status": "active",
       "avatarUrl": "/uploads/avatars/ZMMFNY50PJF1R112N8JU-ca30vn.webp",
-      "bannerUrl": "",
-      "bannerType": "",
+      "bannerUrl": "/uploads/banners/ZMMFNY50PJF1R112N8JU-67gw5b.webp",
+      "bannerType": "image",
       "createdAt": "2026-12-05T08:28:14.782Z",
-      "updatedAt": "2026-12-05T10:22:47.760Z",
+      "updatedAt": "2026-12-05T10:46:10.763Z",
       "createdById": "BPHZTF3FDPWGRK1UNSUF",
       "createdBy": {
         "id": "BPHZTF3FDPWGRK1UNSUF",
