@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-05T05:42:20.204Z",
+  "updatedAt": "2026-12-05T06:10:03.013Z",
   "root": {
     "avatarUrl": "",
     "bannerUrl": "",
@@ -2501,7 +2501,7 @@
       "bannerUrl": "",
       "bannerType": "",
       "createdAt": "2026-11-04T14:21:36.990Z",
-      "updatedAt": "2026-12-05T05:42:20.204Z",
+      "updatedAt": "2026-12-05T06:10:03.013Z",
       "createdById": "ROOTDEVELOPER000001",
       "createdBy": {
         "id": "ROOTDEVELOPER000001",
@@ -2509,15 +2509,7 @@
         "displayName": "Developer",
         "role": "developer"
       },
-      "children": [
-        {
-          "id": "5UXYGYRRVBN163H3TWRH",
-          "username": "toraa",
-          "displayName": "toraa",
-          "role": "user",
-          "createdAt": "2026-12-03T09:47:08.496Z"
-        }
-      ],
+      "children": [],
       "slots": [
         {
           "id": "SX6EZL20Q7ANKRNUNYPCR",
@@ -3613,28 +3605,6 @@
         "username": "nanawstore",
         "displayName": "nanawstore",
         "role": "partner"
-      },
-      "children": [],
-      "slots": []
-    },
-    {
-      "id": "5UXYGYRRVBN163H3TWRH",
-      "username": "toraa",
-      "displayName": "toraa",
-      "role": "user",
-      "passwordHash": "scrypt$16384$8$1$a710485e882f67c9ca4bba324ec04b72$d39612e09767a69462a3fb3cf3e8f9abca1a1ce5be7ac0b99775547a6e16c0c1f9c60264d19fd86327ffeef9cbd50ade23fde96d31bd0c60242dd1bc110173f2",
-      "status": "active",
-      "avatarUrl": "",
-      "bannerUrl": "",
-      "bannerType": "",
-      "createdAt": "2026-12-03T09:47:08.496Z",
-      "updatedAt": "2026-12-03T09:47:08.496Z",
-      "createdById": "EEF6549K2PXNLAD36PCM",
-      "createdBy": {
-        "id": "EEF6549K2PXNLAD36PCM",
-        "username": "SayClooc",
-        "displayName": "SayClooc",
-        "role": "reseller"
       },
       "children": [],
       "slots": []
