@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-06T08:29:49.131Z",
+  "updatedAt": "2026-12-06T08:30:28.656Z",
   "root": {
     "avatarUrl": "",
     "bannerUrl": "",
@@ -765,25 +765,6 @@
           "role": "developer"
         },
         "createdAt": "2026-11-30T15:10:19.799Z"
-      },
-      {
-        "id": "SNN90EZ4BDEY1VALMTMK1",
-        "number": "6283144001598",
-        "label": "",
-        "ownerId": "ROOTDEVELOPER000001",
-        "owner": {
-          "id": "ROOTDEVELOPER000001",
-          "username": "ajidev",
-          "displayName": "Developer",
-          "role": "developer"
-        },
-        "addedById": "ROOTDEVELOPER000001",
-        "addedBy": {
-          "id": "ROOTDEVELOPER000001",
-          "username": "ajidev",
-          "role": "developer"
-        },
-        "createdAt": "2026-12-01T02:40:35.006Z"
       },
       {
         "id": "SBKM4Y19GREJL00Z8VJTR",
