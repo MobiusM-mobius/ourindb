@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-08T13:20:44.540Z",
+  "updatedAt": "2026-12-08T14:04:55.290Z",
   "root": {
     "avatarUrl": "",
     "bannerUrl": "",
@@ -2187,7 +2187,7 @@
       "bannerUrl": "",
       "bannerType": "",
       "createdAt": "2026-11-02T14:26:22.514Z",
-      "updatedAt": "2026-11-25T11:02:54.611Z",
+      "updatedAt": "2026-12-08T14:04:55.290Z",
       "createdById": "ROOTDEVELOPER000001",
       "createdBy": {
         "id": "ROOTDEVELOPER000001",
@@ -2197,25 +2197,6 @@
       },
       "children": [],
       "slots": [
-        {
-          "id": "S4CS7L8L3MPFH0E3YUW3Y",
-          "number": "6285183267263",
-          "label": "utama",
-          "ownerId": "92KD73APP2CD4BSP6ARE",
-          "owner": {
-            "id": "92KD73APP2CD4BSP6ARE",
-            "username": "villain",
-            "displayName": "villain",
-            "role": "partner"
-          },
-          "addedById": "92KD73APP2CD4BSP6ARE",
-          "addedBy": {
-            "id": "92KD73APP2CD4BSP6ARE",
-            "username": "villain",
-            "role": "partner"
-          },
-          "createdAt": "2026-11-06T17:11:48.690Z"
-        },
         {
           "id": "SP7MLBEWD1PTU4025030D",
           "number": "6285862458819",
